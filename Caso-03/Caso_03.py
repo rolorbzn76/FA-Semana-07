@@ -1,4 +1,5 @@
 ﻿"""
+    'DocString'
     Diseñe un programa que imprima y sume la siguiente serie: 3, 10, 17, 24, 31, ..., 94
 """
 
