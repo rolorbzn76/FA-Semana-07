@@ -1,0 +1,8 @@
+C:\Users\rolor\source\repos\Semana-07\Ejemplo-05\bin\Debug\Ejemplo-05.exe.config
+C:\Users\rolor\source\repos\Semana-07\Ejemplo-05\bin\Debug\Ejemplo-05.exe
+C:\Users\rolor\source\repos\Semana-07\Ejemplo-05\bin\Debug\Ejemplo-05.pdb
+C:\Users\rolor\source\repos\Semana-07\Ejemplo-05\obj\Debug\Ejemplo-05.csproj.AssemblyReference.cache
+C:\Users\rolor\source\repos\Semana-07\Ejemplo-05\obj\Debug\Ejemplo-05.csproj.CoreCompileInputs.cache
+C:\Users\rolor\source\repos\Semana-07\Ejemplo-05\obj\Debug\Ejemplo-05.exe
+C:\Users\rolor\source\repos\Semana-07\Ejemplo-05\obj\Debug\Ejemplo-05.pdb
+C:\Users\rolor\source\repos\Semana-07\Ejemplo-05\obj\Debug\Ejemplo-05.exe.config
